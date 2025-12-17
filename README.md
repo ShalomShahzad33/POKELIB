@@ -1,16 +1,82 @@
-# React + Vite
+# 🧿 PokéLib — Pokémon Search App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek and simple Pokémon search application built with **React** and powered by the **PokéAPI**.  
+Search any Pokémon by name and instantly view its key details in a clean, responsive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🔍 Search Pokémon by name
+- ⚡ Real-time data from PokéAPI
+- ⏳ Loading & error handling
+- 🎯 Component-based architecture
+- 🎨 Minimal UI with Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (Hooks & Functional Components)
+- JavaScript (ES6+)
+- PokéAPI
+- Tailwind CSS
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+│   ├── Search.jsx
+│   └── Pokemon.jsx
+├── App.jsx
+└── main.jsx
+```
+
+# 🧠 How It Works
+
+Enter a Pokémon name.
+
+Submit the form to trigger a search.
+
+The app fetches data from PokéAPI.
+
+Pokémon details are displayed instantly.
+
+## 🧪 Try Searching
+
+* pikachu
+
+* charizard
+
+* bulbasaur
+
+* mewtwo
+
+## 🧩 React Concepts Used
+
+* useState
+* useEffect
+* Controlled components
+* Conditional rendering
+* Props
+* Async/Await
+
+`````🏁 Getting Started
+git clone https://github.com/your-username/pokelib.git
+cd pokelib
+npm install
+npm run dev
+`````
+
+# 🙌 Credits
+
+Data from PokéAPI
+
+Built with React
+
+# 👨‍💻 Author
+
+## **Shalom Shahzad**

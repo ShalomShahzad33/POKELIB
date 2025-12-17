@@ -18,7 +18,6 @@ const App = () => {
 
     return (
         <>
-            <div>App</div>
             <Search handleSubmit={handleSubmit} search={search} handleChange={handleChange} />
             <Pokemon query={query} />
         </>

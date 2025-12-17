@@ -11,6 +11,7 @@ const Pokemon = ({query}) => {
             try {
 
                 setLoading(true)
+                setError("")
 
                 const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${query}`)
 
@@ -34,8 +35,8 @@ const Pokemon = ({query}) => {
     }, [query])
 
     return (
-        <>
-            <div>Pokemon</div>
+        <main className="text-center mt-6">
+            <h1 className="text-6xl bg-linear-to-b from-red-700 to-white from-50% to-50% bg-clip-text text-transparent mb-4">POKELIB</h1>
             {loading && <div>Loading...</div>}
             {error && <div>{error}</div>}
             {
@@ -46,7 +47,7 @@ const Pokemon = ({query}) => {
                     <div>Base Experience: {pokemon.base_experience}</div>
                 </div>
             }
-        </>
+        </main>
     )
 }
 export default Pokemon
