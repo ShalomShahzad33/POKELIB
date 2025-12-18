@@ -11,7 +11,7 @@ const Pokemon = ({query}) => {
             try {
 
                 setLoading(true)
-                setError("")
+                setError(null)
 
                 const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${query}`)
 
@@ -24,6 +24,7 @@ const Pokemon = ({query}) => {
                 setLoading(false)
                 console.log(data)
             } catch (error) {
+                setLoading(false)
                 setError(error.message)
             }
         }
